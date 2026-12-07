@@ -1,0 +1,64 @@
+:root {
+  --ink: #0a1628;
+  --navy: #082f4f;
+  --navy-deep: #061a3f;
+  --navy-badge: #082942;
+  --cyan: #85ced1;
+  --teal: #0bbbcb;
+  --mint: #adf1f4;
+  --ice: #f6feff;
+  --ice-feature-top: #dbfeff;
+  --ice-card: rgba(244, 254, 255, 0.76);
+  --colour-muted: #51607a;
+  --muted-stats: #546b6b;
+  --muted-card: #7e828a;
+  --slate: #606c84;
+  --border-grid: rgba(6, 26, 63, 0.64);
+  --border-hairline: rgba(6, 26, 63, 0.14);
+  --border-coa: #afb5c1;
+  --coa-ice: #e1ffff;
+  --colour-white: #ffffff;
+  --off-white: #fffefe;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--colour-white);
+  color: var(--ink);
+  font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-variation-settings: 'wdth' 100;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font-family: inherit;
+  font-variation-settings: 'wdth' 100;
+}
