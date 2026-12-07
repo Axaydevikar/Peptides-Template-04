@@ -80,7 +80,7 @@ export function Footer() {
 
         <div className="footer-bottom-bar archivo">
           <p>
-            &copy; 2026 NexPept. For laboratory research use only. Not for human
+            &copy; 2026 yourbrand. For laboratory research use only. Not for human
             or veterinary use.
           </p>
           <a href="mailto:support@yourbrand.com">support@yourbrand.com</a>
